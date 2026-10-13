@@ -1,0 +1,15 @@
+{
+    "version": "0.1.1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/jjuanrivvera/meta-cli/releases/download/v0.1.1/meta-cli_0.1.1_windows_amd64.zip",
+            "bin": [
+                "meta.exe"
+            ],
+            "hash": "fc6e4d7a43e978ecd018a0eb55813d097250e1c62314db4f1c52ac88b5a247b7"
+        }
+    },
+    "homepage": "https://github.com/jjuanrivvera/meta-cli",
+    "license": "MIT",
+    "description": "Meta Business Graph API command line client"
+}
