@@ -1,12 +1,12 @@
 {
-    "version": "0.1.5",
+    "version": "0.2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jjuanrivvera/meta-cli/releases/download/v0.1.5/meta-cli_0.1.5_windows_amd64.zip",
+            "url": "https://github.com/jjuanrivvera/meta-cli/releases/download/v0.2.0/meta-cli_0.2.0_windows_amd64.zip",
             "bin": [
                 "meta.exe"
             ],
-            "hash": "4b9f74e0ec478cccc3603876533e7952400c5d49d4ce7ea05c43d68bcc42e18c"
+            "hash": "cf48514fbc05338ac2eb7c2097c720a1931a9499149d303906919f7a49861948"
         }
     },
     "homepage": "https://github.com/jjuanrivvera/meta-cli",
